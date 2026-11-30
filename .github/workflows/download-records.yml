@@ -1,0 +1,31 @@
+name: Record app downloads
+on:
+  schedule:
+    - cron: '41 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: download-records
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test counter and record snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node --test tests/download-counts.test.mjs
+          node scripts/record-downloads.mjs
+      - name: Save dated record
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add stats/downloads.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record daily app download counts'
+            git push
+          fi

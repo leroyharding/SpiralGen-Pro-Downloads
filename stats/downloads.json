@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "repository": "leroyharding/SpiralGen-Pro-Downloads",
+  "snapshots": [
+    {
+      "date": "2026-11-30",
+      "recordedAt": "2026-11-30T05:24:04.280Z",
+      "installer": 0,
+      "portable": 0,
+      "total": 0,
+      "assets": [
+        {
+          "id": 811237898,
+          "release": "v2.4.2",
+          "name": "SpiralGenPro-2.4.2-windows-x64-portable.zip",
+          "kind": "portable",
+          "downloads": 0
+        },
+        {
+          "id": 811236638,
+          "release": "v2.4.2",
+          "name": "SpiralGenPro-2.4.2-windows-x64-setup.exe",
+          "kind": "installer",
+          "downloads": 0
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-30T05:24:04.280Z"
+}
