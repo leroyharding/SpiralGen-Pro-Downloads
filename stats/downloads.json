@@ -553,7 +553,30 @@
           "downloads": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "recordedAt": "2026-12-27T14:46:09.702Z",
+      "installer": 2,
+      "portable": 4,
+      "total": 6,
+      "assets": [
+        {
+          "id": 811237898,
+          "release": "v2.4.2",
+          "name": "SpiralGenPro-2.4.2-windows-x64-portable.zip",
+          "kind": "portable",
+          "downloads": 4
+        },
+        {
+          "id": 811236638,
+          "release": "v2.4.2",
+          "name": "SpiralGenPro-2.4.2-windows-x64-setup.exe",
+          "kind": "installer",
+          "downloads": 2
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-26T14:26:03.405Z"
+  "updatedAt": "2026-12-27T14:46:09.702Z"
 }
